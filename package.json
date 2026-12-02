@@ -1,0 +1,13 @@
+{
+  "name": "repro-solid-primitives-presence-zero-exit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node --conditions=browser repro.mjs"
+  },
+  "dependencies": {
+    "@solid-primitives/presence": "1.1.0",
+    "solid-js": "2.0.4"
+  }
+}
